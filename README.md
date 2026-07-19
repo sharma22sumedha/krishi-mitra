@@ -1,7 +1,7 @@
 # 🌱 KrishiMitra — AI Agriculture Platform
 
 Full-stack crop recommendation app: React/Vite/Tailwind frontend + Python Flask ML backend.
-
+Helping farmers choose the best crop based on soil nutrients and environmental conditions.
 ---
 
 ## 📁 Project Structure
@@ -137,6 +137,10 @@ Frontend runs at: http://localhost:5173
 | State | React Context + sessionStorage |
 
 ---
+![Python](https://img.shields.io/badge/Python-3.10-blue?logo=python)
+![Flask](https://img.shields.io/badge/Flask-Web%20Framework-black?logo=flask)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-ML-orange?logo=scikitlearn)
+![React](https://img.shields.io/badge/React-Frontend-blue?logo=react)
 
 ## 📝 Notes
 
